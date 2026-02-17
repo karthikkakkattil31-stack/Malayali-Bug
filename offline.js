@@ -1,5 +1,5 @@
 ﻿{
-	"version": 1771305613,
+	"version": 1771320002,
 	"fileList": [
 		"data.js",
 		"c2runtime.js",
@@ -7,6 +7,7 @@
 		"offlineClient.js",
 		"images/player-sheet0.png",
 		"images/player-sheet1.png",
+		"images/player-sheet2.png",
 		"images/horizontalplatform-sheet0.png",
 		"images/start-sheet0.png",
 		"images/end-sheet0.png",
